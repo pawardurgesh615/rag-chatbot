@@ -1,0 +1,5 @@
+__pycache__/
+.env
+index_store/
+.pytest_cache/
+.venv/

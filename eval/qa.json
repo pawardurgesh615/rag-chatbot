@@ -1,0 +1,18 @@
+[
+  {"question": "How many days a week can I work from home?", "source": "remote_work_policy.md", "key_phrase": "three days per week"},
+  {"question": "How much money do I get to set up my home office?", "source": "remote_work_policy.md", "key_phrase": "600 dollars"},
+  {"question": "What hours do I have to be online?", "source": "remote_work_policy.md", "key_phrase": "10:00 and 15:00"},
+  {"question": "What do I need to log in securely while remote?", "source": "remote_work_policy.md", "key_phrase": "hardware security key"},
+  {"question": "How many vacation days do I get each year?", "source": "leave_and_benefits.md", "key_phrase": "25 days"},
+  {"question": "How long is parental leave for the primary caregiver?", "source": "leave_and_benefits.md", "key_phrase": "16 weeks"},
+  {"question": "When do I need a doctor's note for being sick?", "source": "leave_and_benefits.md", "key_phrase": "three consecutive days"},
+  {"question": "How much can I spend on courses and conferences?", "source": "leave_and_benefits.md", "key_phrase": "1,500 dollars"},
+  {"question": "How big can a pull request be?", "source": "engineering_handbook.md", "key_phrase": "400 changed lines"},
+  {"question": "When are releases to production not allowed?", "source": "engineering_handbook.md", "key_phrase": "frozen every Friday"},
+  {"question": "How much extra pay do engineers get for being on call?", "source": "engineering_handbook.md", "key_phrase": "300 dollar stipend"},
+  {"question": "What test coverage must the main branch maintain?", "source": "engineering_handbook.md", "key_phrase": "above 80 percent"},
+  {"question": "How soon must I file a reimbursement request?", "source": "expenses_and_travel.md", "key_phrase": "within 30 days"},
+  {"question": "What is the nightly hotel price limit?", "source": "expenses_and_travel.md", "key_phrase": "180 dollars per night"},
+  {"question": "How far ahead do I need to book a flight?", "source": "expenses_and_travel.md", "key_phrase": "14 days in advance"},
+  {"question": "Is beer or wine covered on business trips?", "source": "expenses_and_travel.md", "key_phrase": "Alcohol is not reimbursable"}
+]
